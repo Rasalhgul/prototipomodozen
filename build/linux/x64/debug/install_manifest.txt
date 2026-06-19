@@ -1,0 +1,15 @@
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/realface
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/lib/libfile_selector_linux_plugin.so
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/flutter_assets/shaders/stretch_effect.frag
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/rasalhgul/realface/build/linux/x64/debug/bundle/data/flutter_assets/assets/logo.png
